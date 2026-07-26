@@ -1,0 +1,17 @@
+[
+  { "sku_id": "RF-0241", "name": "RF Series Connector, SMA Male", "category": "RF Connectors", "price": 4.75, "inventory_qty": 1290, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "RF-0242", "name": "RF Series Connector, SMA Female", "category": "RF Connectors", "price": 5.10, "inventory_qty": 1010, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "RF-0243", "name": "RF Series Connector, N-Type Male", "category": "RF Connectors", "price": 7.40, "inventory_qty": 650, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "IP-1101", "name": "IP68 Circular Connector, 4-pin", "category": "Circular Connectors", "price": 11.20, "inventory_qty": 2200, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "IP-1102", "name": "IP68 Circular Connector, 8-pin", "category": "Circular Connectors", "price": 14.55, "inventory_qty": 1900, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "IP-1103", "name": "IP68 Circular Connector, 12-pin", "category": "Circular Connectors", "price": 19.10, "inventory_qty": 480, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "CA-2201", "name": "Cable Assembly, RF Coax 500mm", "category": "Cable Assemblies", "price": 22.50, "inventory_qty": 330, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "CA-2202", "name": "Cable Assembly, RF Coax 1000mm", "category": "Cable Assemblies", "price": 29.50, "inventory_qty": 210, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "BD-3301", "name": "Board-to-Board Connector, 0.5mm pitch", "category": "Board Connectors", "price": 3.20, "inventory_qty": 5500, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "BD-3302", "name": "Board-to-Board Connector, 1.0mm pitch", "category": "Board Connectors", "price": 3.85, "inventory_qty": 4300, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "PW-4401", "name": "Power Connector, 3-pin, 15A", "category": "Power Connectors", "price": 8.40, "inventory_qty": 780, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "PW-4402", "name": "Power Connector, 6-pin, 30A", "category": "Power Connectors", "price": 13.70, "inventory_qty": 540, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "SC-5501", "name": "Sealed Connector Housing, 2-way", "category": "Sealed Connectors", "price": 6.20, "inventory_qty": 1150, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "SC-5502", "name": "Sealed Connector Housing, 4-way", "category": "Sealed Connectors", "price": 9.00, "inventory_qty": 900, "batch_date": "2026-07-25T06:00:00Z" },
+  { "sku_id": "FI-6601", "name": "Fiber Optic Connector, LC Duplex", "category": "Fiber Connectors", "price": 19.50, "inventory_qty": 240, "batch_date": "2026-07-25T06:00:00Z" }
+]
