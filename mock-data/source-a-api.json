@@ -1,0 +1,17 @@
+[
+  { "sku_id": "RF-0241", "name": "RF Series Connector, SMA Male", "category": "RF Connectors", "price": 4.82, "inventory_qty": 1240 },
+  { "sku_id": "RF-0242", "name": "RF Series Connector, SMA Female", "category": "RF Connectors", "price": 5.10, "inventory_qty": 980 },
+  { "sku_id": "RF-0243", "name": "RF Series Connector, N-Type Male", "category": "RF Connectors", "price": 7.45, "inventory_qty": 620 },
+  { "sku_id": "IP-1101", "name": "IP68 Circular Connector, 4-pin", "category": "Circular Connectors", "price": 11.20, "inventory_qty": 2100 },
+  { "sku_id": "IP-1102", "name": "IP68 Circular Connector, 8-pin", "category": "Circular Connectors", "price": 14.60, "inventory_qty": 1850 },
+  { "sku_id": "IP-1103", "name": "IP68 Circular Connector, 12-pin", "category": "Circular Connectors", "price": 18.90, "inventory_qty": 440 },
+  { "sku_id": "CA-2201", "name": "Cable Assembly, RF Coax 500mm", "category": "Cable Assemblies", "price": 22.00, "inventory_qty": 310 },
+  { "sku_id": "CA-2202", "name": "Cable Assembly, RF Coax 1000mm", "category": "Cable Assemblies", "price": 29.50, "inventory_qty": 195 },
+  { "sku_id": "BD-3301", "name": "Board-to-Board Connector, 0.5mm pitch", "category": "Board Connectors", "price": 3.20, "inventory_qty": 5400 },
+  { "sku_id": "BD-3302", "name": "Board-to-Board Connector, 1.0mm pitch", "category": "Board Connectors", "price": 3.80, "inventory_qty": 4200 },
+  { "sku_id": "PW-4401", "name": "Power Connector, 3-pin, 15A", "category": "Power Connectors", "price": 8.40, "inventory_qty": 760 },
+  { "sku_id": "PW-4402", "name": "Power Connector, 6-pin, 30A", "category": "Power Connectors", "price": 13.70, "inventory_qty": 520 },
+  { "sku_id": "SC-5501", "name": "Sealed Connector Housing, 2-way", "category": "Sealed Connectors", "price": 6.10, "inventory_qty": 1100 },
+  { "sku_id": "SC-5502", "name": "Sealed Connector Housing, 4-way", "category": "Sealed Connectors", "price": 8.90, "inventory_qty": 880 },
+  { "sku_id": "FI-6601", "name": "Fiber Optic Connector, LC Duplex", "category": "Fiber Connectors", "price": 19.00, "inventory_qty": 230 }
+]
